@@ -10979,6 +10979,99 @@ p {
     bottom: -2rem;
   }
 }
+@media (min-width: 992px) {
+  .CV {
+      position: relative;
+  }
+
+  .CV .CV-img {
+      width: 15%;
+      float: right;
+  }
+
+  .CV .intro-text {
+      left: 0;
+      width: 45%;
+      margin-top: 3rem;
+      position: absolute;
+  }
+
+  .CV .intro-text .intro-button {
+      width: 100%;
+      left: 0;
+      position: absolute;
+      bottom: -2rem;
+  }
+}
+/* === Styles dédiés à la page CV === */
+.cv-sheet {
+  background-color: #fbf3e8;
+  color: #212529;
+}
+
+.cv-sidebar {
+  background-color: #d8be9f;
+  color: #212529;
+}
+
+.cv-sidebar-title {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(47, 23, 15, 0.25);
+}
+
+.cv-list li {
+  margin-bottom: 0.65rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.cv-photo {
+  max-height: 260px;
+  width: auto;
+  object-fit: cover;
+}
+
+.cv-main {
+  background-color: #fbf3e8;
+}
+
+.cv-section-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-align: center;
+  color: #2F170F;
+  margin-bottom: 1.25rem;
+}
+
+.cv-item p {
+  line-height: 1.5;
+}
+
+@media print {
+  body {
+    background: #fff !important;
+  }
+  #mainNav,
+  header,
+  .cta,
+  .footer {
+    display: none !important;
+  }
+  .page-section {
+    margin: 0 !important;
+  }
+  .cv-sheet {
+    box-shadow: none !important;
+  }
+}
+
 @media (min-width: 1200px) {
   .intro .intro-text {
     width: 45%;
