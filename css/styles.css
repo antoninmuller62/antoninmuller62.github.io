@@ -2878,31 +2878,6 @@ textarea.form-control-lg {
   --bs-btn-disabled-border-color: #2F170F;
 }
 
-.btn-comp {
-  background-color: rgba(var(--bs-secondary-rgb), 0.92);
-  color: var(--bs-highlight-bg);
-  border: var(--bs-border-width) var(--bs-border-style) rgba(var(--bs-primary-rgb), 0.6);
-  border-radius: var(--bs-border-radius);
-  padding: 0.6rem 1.1rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-  cursor: pointer;
-}
-
-.btn-comp:hover,
-.btn-comp:focus-visible {
-  background-color: rgba(var(--bs-primary-rgb), 0.22);
-  border-color: var(--bs-primary);
-  color: var(--bs-white);
-  outline: none;
-}
-
-.btn-comp.active {
-  background-color: var(--bs-primary);
-  border-color: var(--bs-primary);
-  color: var(--bs-secondary);
-}
 
 .footer-portfolio {
   background-color: rgba(var(--bs-secondary-rgb), 0.95);
