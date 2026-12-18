@@ -2878,6 +2878,18 @@ textarea.form-control-lg {
   --bs-btn-disabled-border-color: #2F170F;
 }
 
+.btn-comp {
+  --background-color: var(--bg-brun-clair);
+  --color: var(--texte-creme);
+  --border: 1px solid rgba(214, 158, 78, 0.55);
+  --border-radius: 0.375rem;
+  --padding: 0.6rem 1.1rem;
+  --font-size: 0.9rem;
+  --font-weight: 600;
+  --transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  --cursor: pointer;
+}
+
 .btn-success {
   --bs-btn-color: #fff;
   --bs-btn-bg: #198754;
